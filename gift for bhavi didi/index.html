@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Bhavishka Didi ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         1. MEMORIES
+    ========================== -->
+
+    <section id="memoryPage" class="page active">
+
+        <div class="rakhi">🪢</div>
+
+        <p class="subtitle">A SPECIAL RAKSHA BANDHAN GIFT</p>
+
+        <h1>For Bhavishka Didi ❤️</h1>
+
+        <p class="intro">
+            some beautiful memories, specially with you.
+        </p>
+
+        <div class="memory-gallery">
+
+            <div class="memory-card">
+                <img src="images/photo1.jpeg">
+                <p>One beautiful memory ❤️</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/photo2.jpeg">
+                <p>A moment to remember 🌸</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/photo3.jpeg">
+                <p>Memories that make me smile 😊</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/photo4.jpeg">
+                <p>Forever special ✨</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/photo5.jpeg">
+                <p>Our beautiful memories ❤️</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/photo6.jpeg">
+                <p>One morebeautiful memory ❤️</p>
+            </div>
+
+        </div>
+
+        <button class="main-button" onclick="openQuiz()">
+            🎁 Open Your Surprise
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         2. BROTHER QUIZ
+    ========================== -->
+
+    <section id="quizPage" class="page">
+
+        <div class="quiz-box">
+
+            <div class="big-emoji">🎮</div>
+
+            <p class="subtitle">A LITTLE CHALLENGE</p>
+
+            <h1>How Well Do You Know Your Brother?</h1>
+
+            <p id="questionNumber"></p>
+
+            <h2 id="question"></h2>
+
+            <div id="options"></div>
+
+            <div id="answerMessage"></div>
+
+            <div id="scoreText"></div>
+
+            <button id="nextButton" onclick="nextQuestion()">
+                Next Question ➜
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         3. EMOTIONAL LETTER
+    ========================== -->
+
+    <section id="letterPage" class="page">
+
+        <div class="letter-wrapper">
+
+            <div class="rakhi">🪢 ❤️ 🪢</div>
+
+            <p class="subtitle">HAPPY RAKSHA BANDHAN</p>
+
+            <h1>Dear Bhavishka Didi ❤️</h1>
+
+            <div class="letter">
+
+                <p>Dear Didi,</p>
+
+                <p>
+                    Sometimes, we don't realize how special a relationship
+                    is until we stop and look at all the little memories
+                    we've created together.
+                </p>
+
+                <p>
+                    From the silly fights to the random laughs, from
+                    annoying each other to helping each other, every little
+                    moment has become a part of our story. And honestly,
+                    I wouldn't want this story any other way. ❤️
+                </p>
+
+                <p>
+                    You are not just my elder sister. You are someone who
+                    has been a very important part of my life. There are
+                    so many things I may not always say, but I hope you
+                    know that I truly appreciate you.
+                </p>
+
+                <p>
+                    You have seen me grow, you have tolerated my nonsense 😂,
+                    and you've been there through so many moments.
+                    Even when we argue or tease each other, at the end
+                    of the day, you will always be my
+                    <strong>Bhavishka Didi</strong>. 🥰
+                </p>
+
+                <p>
+                    As your brother, I may not always express my feelings
+                    perfectly, but this little surprise is my small way
+                    of saying:
+                </p>
+
+                <p class="highlight">
+                    Thank you for being my sister. ❤️
+                </p>
+
+                <p>
+                    I hope whenever you look back at these memories,
+                    they make you smile. And I hope we continue making
+                    many more memories together — more laughter, more
+                    adventures, more silly fights and many more beautiful
+                    moments.
+                </p>
+
+                <p>
+                    No matter how much we grow or how much life changes,
+                    one thing will always remain the same:
+                </p>
+
+                <p class="big-line">
+                    You will always be my Didi. ❤️
+                </p>
+
+                <p>
+                    So today, on Raksha Bandhan, I just want to say...
+                </p>
+
+                <p class="wish">
+                    Happy Raksha Bandhan,<br>
+                    Bhavishka Didi! 🪢❤️
+                </p>
+
+                <p class="sign">
+                    With lots of love,<br>
+                    <strong>Your Little Brother Nirbhay❤️</strong>
+                </p>
+
+            </div>
+
+            <button class="main-button" onclick="showMemoryReveal()">
+                Continue ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         4. ONE LAST MEMORY
+    ========================== -->
+
+    <section id="revealPage" class="page">
+
+        <div class="reveal-box">
+
+            <div class="big-emoji">📸</div>
+
+            <p class="subtitle">ONE LAST MEMORY</p>
+
+            <h1>There's One More...</h1>
+
+            <p class="intro">
+                I saved one special memory just for the end.
+            </p>
+
+            <div class="hidden-photo">
+
+                <div id="photoCover">
+                    ❤️
+                    <span>Tap to Reveal</span>
+                </div>
+
+                <img
+                    id="finalPhoto"
+                    src="images/photo6.jpeg"
+                    alt="Our Special Memory"
+                >
+
+            </div>
+
+            <button
+                id="revealButton"
+                class="main-button"
+                onclick="revealPhoto()"
+            >
+                ✨ Reveal Memory
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         5. COUNTDOWN
+    ========================== -->
+
+    <section id="countdownPage" class="page">
+
+        <div class="countdown-box">
+
+            <div class="big-emoji">🎁</div>
+
+            <p class="subtitle">ONE LAST THING...</p>
+
+            <h1>Ready, Didi?</h1>
+
+            <p class="count-text">
+                Your final surprise is coming...
+            </p>
+
+            <div id="countNumber">
+                3
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         6. FINAL SURPRISE
+    ========================== -->
+
+    <section id="finalPage" class="page">
+
+        <div class="final-box">
+
+            <div class="final-rakhi">
+                🪢
+            </div>
+
+            <p class="subtitle">
+                THE FINAL SURPRISE
+            </p>
+
+            <h1>
+                Happy Raksha Bandhan
+            </h1>
+
+            <h2>
+                Bhavishka Didi ❤️
+            </h2>
+
+            <div class="final-photo">
+
+                <img
+                    src="images/photo7.jpeg"
+                    alt="Bhavishka Didi"
+                >
+
+            </div>
+
+            <p class="final-message">
+                No matter where life takes us,
+                you'll always have a special place
+                in my heart. ❤️
+            </p>
+
+            <div class="final-love">
+                🪢 ❤️ 🥰 ❤️ 🪢
+            </div>
+
+            <p class="brother">
+                — Your Brother ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
